@@ -5,3 +5,4 @@ generated/
 
 .codex/
 .agents/runs/
+.agents/setup/

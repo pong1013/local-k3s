@@ -8,6 +8,9 @@
 
 ## Verification
 
+- Status: complete
+- Complete verification: `make test`
+
 - Complete repository verification: `make test`.
 - `make test` runs `make syntax` and the integration scripts under `tests/integration/`.
 - The integration scripts use mocks for external tools. Passing them does not prove that real Multipass VMs, k3s, Helm charts, or network installation work.
@@ -33,3 +36,7 @@
 - Local ticket commits require the approved ticket scope and passing ticket quality evidence.
 - Pushing the branch and creating a pull request require a separate Delivery Gate approval for the exact target and changes.
 - Never merge the pull request or directly close its issues as part of this workflow.
+
+## Workspace
+
+- Apply the existing Workspace and ownership policy above.
